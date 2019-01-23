@@ -1,10 +1,20 @@
 # Static pages with content from content manager
+The following pages are mainly static, but can be changed via Wordpress/CM
 * Home
 * Course
-* Register - input into database?
+* Register (input into database?)
 * FAQ
 
-# Pages with content from event db
+# Dynamic pages with content from event db & content manager
+The following pages are dynamic, pulling data from the event db. Some pages might also have content from Wordpress (e.g. an event write-up)
+
+* Event history - list of all past events
+* Individual event, including write-up from Wordpress)
+* Individual participant
+* Records
+
+The data on these pages is as follows:
+
 ## Event history
 * run # (link to event)
 * date (link to event)
